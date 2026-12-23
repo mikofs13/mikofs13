@@ -3,7 +3,7 @@
 
 # 🏎️ Michael Sahle
 
-### Software Engineering Student | Full-Stack Developer | ML Enthusiast
+### Software Engineer | Full-Stack Developer | ML Enthusiast
 
 *Engineering ideas into reality, one commit at a time.*
 
@@ -15,7 +15,7 @@
 
 ### 🏁 About Me
 
-- 🎓 Software Engineering student at Addis Ababa University
+- 💻 Software Engineer at Addis Tech Group
 - 🤖 Interested in Machine Learning and Computer Vision
 - 💻 Building full-stack applications and practical software
 - ☁️ Exploring cloud technologies and DevOps
